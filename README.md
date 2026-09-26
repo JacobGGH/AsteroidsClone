@@ -11,7 +11,7 @@ My next goal is to start making a more fully fushed-out version of the game fram
 **Update: 26 September, 2026**
 This goal has been realized and the framework is now available! Links:
 - [Command Line Game Framework (CLGF)](https://github.com/JacobGGH/CLGF)
-- [Latest release](https://github.com/JacobGGH/CLGF/releases/tag/v1.0.0)
+- [Latest CLGF release](https://github.com/JacobGGH/CLGF/releases/tag/v1.0.0)
 - [Documentation](https://jacobggh.github.io/CLGF_Docs/)
 - [CLGF tutorial video](https://youtu.be/b9SqcLTvZz0)
 
