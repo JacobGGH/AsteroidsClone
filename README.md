@@ -2,7 +2,7 @@
 
 ![Project Image](https://i.imgur.com/t91GFm4.png)
 
-[Project blog post](https://devquest.blot.im/making-a-game-for-windows-command-prompt)
+[Project blog post](https://www.jacob-g-arts.com/programming/making-a-game-for-windows-command-prompt)
 
 **Asteroids Clone** is a clone of the classic "Asteroids" arcade game written in C# which runs in the Windows command prompt (aka: console). The goal of this project was to re-create a classic game purely from scratch without any 3rd party frameworks/libraries (i.e. MonoGame, Pygame, etc.). In order to achieve this goal I wrote my own minimal game framework for the console in which the game was programmed! This minimal game framework (name not yet decided) supports: loading and rendering multiple sprites (made up of ASCII art), checking if two sprites are colliding, entering and exiting different game scenes, running at a target FPS, and a few other things.
 
